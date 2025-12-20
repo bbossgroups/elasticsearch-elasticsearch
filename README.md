@@ -5,9 +5,9 @@ Bboss is a good elasticsearch Java rest client. It operates and accesses elastic
 
 JDK requirement: JDK 1.8+
 
-Elasticsearch version requirements: 1.x,2.X,5.X,6.X,7.x,8.x,+
+Elasticsearch version requirements: 1.x,2.X,5.X,6.X,7.x,8.x,9.x,+
 
-Spring booter 1.x,2.x,+
+Spring booter 1.x,2.x,3.x,+
 
 Spring boot环境配置和maven坐标导入，可以参考文档：
 
@@ -27,7 +27,7 @@ Elasticsearch 到elasticsearch数据同步
 Elasticsearch 到数据库数据同步
 
 ## 支持的Elasticsearch版本：
-1.x,2.x,5.x,6.x,7.x,8.x,+
+1.x,2.x,5.x,6.x,7.x,8.x,9.x,+
 
 ## 支持海量PB级数据同步导入功能
 
